@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swapnali Portfolio</title>
+
+    <link rel="stylesheet" href="portfolio.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    
+  </head>
+
+  <body>
+    <div class="intro" id="intro">
+
+  <div class="intro-card">
+    <h1>Welcome to My Portfolio</h1>
+    <p>Let's build something amazing </p>
+
+    <button onclick="enterSite()">Let's Go</button>
+  </div>
+
+</div>
+
+
+
+<div class="modal" id="hireModal">
+
+  <div class="modal-content">
+    <h2>Thank You! </h2>
+    <p>“Thanks for reaching out! Let’s create something awesome.”</p>
+
+    <button onclick="closeModal()">Close</button>
+  </div>
+
+</div>
+    <!-- Navbar -->
+
+    <nav class="navbar">
+      <div class="logo">
+        <h2>Swapnali</h2>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="hire-btn"  onclick="openModal()" >Hire Me</button>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h3>Hello, I'm</h3>
+
+        <h1>Swapnali Hajare</h1>
+
+        <h2>Frontend Developer</h2>
+
+        <p>
+        I am a Frontend Web Developer passionate about building responsive, user-friendly, and modern websites using HTML, CSS, Bootstrap, and JavaScript. I focus on writing clean, maintainable code and creating interactive, mobile-friendly web experiences that combine functionality with an intuitive user interface.
+        </p>
+<div class="hero-buttons">
+
+    <a href="#projects" class="btn1">
+        View Projects
+    </a>
+
+    <button class="download-btn" id="downloadBtn">
+
+        <div class="download-circle" id="downloadCircle">
+
+            <i class="fa-solid fa-download"></i>
+
+        </div>
+
+        <span id="downloadText">
+             Resume
+        </span>
+
+    </button>
+
+</div>
+    </section>
+
+    <!-- Skills Section -->
+
+    <section class="skills" id="skills">
+      <h1 class="heading">My Skills</h1>
+
+      <!-- Technical Skills -->
+
+      <h2>Technical Skills</h2>
+
+      <div class="slider">
+        <div class="slide-track">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>Bootstrap</span>
+          <span>JavaScript</span>
+          <span>Java</span>
+
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+
+      <h2>Soft Skills</h2>
+
+      <div class="slider reverse">
+        <div class="slide-track">
+          <span>Communication</span>
+          <span>Leadership</span>
+          <span>Team Work</span>
+          <span>Problem Solving</span>
+          <span>Time Management</span>   
+        </div>
+      </div>
+
+      <!-- Tools -->
+
+      <h2>Tools</h2>
+
+      <div class="slider">
+        <div class="slide-track">
+          <span>VS Code</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>IntelliJ IDEA</span>
+          <span>Figma</span>
+
+        </div>
+      </div>
+    </section>
+
+
+ <section class="projects" id="projects">
+
+  <h1 class="project-heading">My Projects</h1>
+
+  <div class="project-container">
+
+    <!-- CARD 1 -->
+    <div class="card">
+      <div class="content">
+
+        <!-- FRONT -->
+        <div class="front">
+          <h2>Spotify Clone</h2>
+              <pre>
+
+            
+          </pre>
+          <p>Music streaming UI clone with a modern Spotify-inspired layout.</p>
+        </div>
+
+        <!-- BACK -->
+        <div class="back">
+          <h3>Technologies Used</h3>
+
+          <div class="tech">
+            <span>HTML</span>
+            <span>CSS</span>
+          
+          </div>
+              <pre>
+
+            
+          </pre>
+
+          <div class="links">
+            <a href="https://github.com/swapnali9342/spotify-frontend" target="_blank">GitHub</a>
+            <a href="spotify.mp4" target="_blank">Output</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+      <div class="card">
+      <div class="content">
+
+        <!-- FRONT -->
+        <div class="front">
+          <h2>Tesla  Clone </h2>
+              <pre>
+
+            
+          </pre>
+          <p>Clean electric car landing page UI inspired by Tesla design.</p>
+        </div>
+
+        <!-- BACK -->
+        <div class="back">
+          <h3>Technologies Used</h3>
+
+          <div class="tech">
+            <span>HTML</span>
+            <span>CSS</span>
+           
+          </div>
+              <pre>
+
+            
+          </pre>
+
+          <div class="links">
+            <a href="https://github.com/swapnali9342/staticweb" target="_blank">GitHub</a>
+            <a href="20260628-1057-29.1315135.mp4" target="_blank">Output</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+      <div class="card">
+      <div class="content">
+
+        <!-- FRONT -->
+        <div class="front">
+          <h2>Dating App UI</h2>
+              <pre>
+
+            
+          </pre>
+          <p>Modern dating app interface with swipe-style profile layout.</p>
+        </div>
+
+        <!-- BACK -->
+        <div class="back">
+          <h3>Technologies Used</h3>
+
+          <div class="tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JS</span>
+          </div>
+              <pre>
+
+            
+          </pre>
+
+          <div class="links">
+            <a href="https://github.com/swapnali9342/dating-app" target="_blank">GitHub</a>
+            <a href="Dating App — Mozilla Firefox 2026-06-22 17-27-05.mp4" target="_blank">Output</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="content">
+
+        <div class="front">
+          <h2>Bootstrap UI </h2>
+          <pre>
+
+
+          </pre>
+          <p>Responsive UI built using Bootstrap components and grid system.</p>
+        </div>
+
+        <div class="back">
+          <h3>Technologies Used</h3>
+
+          <div class="tech">
+            <span>Bootstrap</span>
+            <span>JS</span>
+          </div>
+              <pre>
+
+            
+          </pre>
+
+          <div class="links">
+            <a href="https://github.com/swapnali9342/bootstrap_project">GitHub</a>
+            <a href="20260628-1101-50.8580733.mp4">Output</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+
+  
+
+  <!-- Currently Working On -->
+
+<section class="working" id="working">
+
+    <h1 class="working-heading">Currently Working On</h1>
+
+    <div class="working-card">
+
+        <h2>HireReady</h2>
+
+        <p>
+            A modern career preparation platform built using
+            HTML, CSS, JavaScript and Bootstrap. The project
+            helps students improve their technical skills through
+            quizzes, learning resources, resume building and
+            interview preparation.
+        </p>
+
+        <div class="working-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+        </div>
+        <div class="links">
+            <a href="https://github.com/swapnali9342/HireReady.git">GitHub</a>
+            <a href="https://swapnali9342.github.io/HireReady/">Output</a>
+          </div>
+
+        <p class="status">
+            🚧 Currently in Development
+        </p>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+<section class="contact" id="contact">
+  <h1 class="contact-heading">Contact Me</h1>
+
+  <div class="contact-container">
+
+    <!-- LEFT SIDE -->
+    <div class="contact-info">
+      <h2>Let's Connect</h2>
+
+      <p>
+        Have a project in mind or want to work together? Feel free to contact me.
+      </p>
+
+      <div class="info">
+        <i class="fa-solid fa-envelope"></i>
+        <span>swapnalihajre03@gmail.com</span>
+      </div>
+
+      <div class="info">
+        <i class="fa-solid fa-phone"></i>
+        <span>+91 91236 88874</span>
+      </div>
+
+      <div class="info">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>Pune, Maharashtra</span>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE FORM -->
+    <div class="contact-form">
+
+      <form id="contact-form">
+
+        <input type="text" name="name" placeholder="Your Name" required />
+
+        <input type="email" name="email" placeholder="Your Email" required />
+
+        <input type="text" name="subject" placeholder="Subject" />
+
+        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+      </form>
+
+    </div>
+
+  </div>
+</section>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+      <div class="footer-social">
+        <h3>Follow Me</h3>
+
+        <a href="https://github.com/swapnali9342" target="_blank">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/swapnali-hajare-875132316" target="_blank">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="https://www.instagram.com/swapanli_49/" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="mailto:swapnalihajare03@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </footer>
+<script>
+
+const btn=document.getElementById("downloadBtn");
+
+const text=document.getElementById("downloadText");
+
+btn.addEventListener("click",()=>{
+
+btn.classList.add("loading");
+
+text.innerHTML="Downloading...";
+
+setTimeout(()=>{
+
+btn.classList.remove("loading");
+
+btn.classList.add("done");
+
+text.innerHTML="Downloaded ✓";
+
+const link=document.createElement("a");
+
+link.href="Swapnali_Resume.pdf";
+
+link.download="Swapnali_Hajare_Resume.pdf";
+
+link.click();
+
+},3000);
+
+setTimeout(()=>{
+
+btn.classList.remove("done");
+
+text.innerHTML="Download Resume";
+
+},5500);
+
+});
+
+</script>
+<script>
+  function openModal() {
+    document.getElementById("hireModal").classList.add("show");
+  }
+
+  function closeModal() {
+    document.getElementById("hireModal").classList.remove("show");
+  }
+</script>
+<script>
+  function enterSite() {
+    document.getElementById("intro").classList.add("hide");
+  }
+</script>
+
+    
+  </body>
+</html>
